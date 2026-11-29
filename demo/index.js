@@ -118,7 +118,7 @@ var proto = {
     this.fade ? this.fadeOut() : this.fadeIn();
     return this;
   },
-  add(child) {
+  addChild(child) {
     this.appendChild(child);
     return this;
   },
@@ -1107,5 +1107,5 @@ for (const panel of panels) {
 }
 controller.init();
 
-//# debugId=55E31A4E15FC6A3764756E2164756E21
+//# debugId=C4C4B0F590E05C1C64756E2164756E21
 //# sourceMappingURL=index.js.map
