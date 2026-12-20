@@ -17,7 +17,7 @@
     },
     "devDependencies": {
         "@wxn0brp/biome": "*",
-        "sass": "^1",
+        "sass": "^2.0.0",
         "tsc-alias": "^1",
         "typescript": "^7"
     },
